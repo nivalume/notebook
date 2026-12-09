@@ -12,6 +12,12 @@
 
 ## 在 Colab 打开 Notebook
 
+本地版本可以在 Colab 通过 **文件 → 上传笔记本** 打开，然后选择 **运行时 → 全部运行**。
+
+推送到 `main` 后，可以使用 GitHub 入口。
+
+- [Quant Math（第 1 章为 EWMA）](https://colab.research.google.com/github/nivalume/notebook/blob/main/notebooks/quant/quant_math.ipynb)
+
 1. 将 Notebook 放入 `notebooks/` 下对应的主题目录，提交并推送到 `main`。
 2. 将下方链接中的 `PATH.ipynb` 替换为 Notebook 在仓库中的完整相对路径，再把链接加到本节。[Open in Colab 官方仓库](https://github.com/googlecolab/open_in_colab)
 
